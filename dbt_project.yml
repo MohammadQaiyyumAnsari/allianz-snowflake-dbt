@@ -1,0 +1,16 @@
+﻿name: 'allianz_dbt'
+version: '1.0.0'
+config-version: 2
+
+profile: 'allianz_duckdb'
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+
+models:
+  allianz_dbt:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

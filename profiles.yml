@@ -1,0 +1,7 @@
+﻿allianz_duckdb:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: 'allianz_warehouse.duckdb'
+      threads: 4

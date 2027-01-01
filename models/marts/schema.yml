@@ -1,0 +1,19 @@
+﻿version: 2
+
+models:
+  - name: dim_policy
+    columns:
+      - name: policy_id
+        tests:
+          - not_null
+          - unique
+  - name: fact_claims
+    columns:
+      - name: claim_id
+        tests:
+          - not_null
+          - unique
+      - name: claim_status
+        tests:
+          - accepted_values:
+              values: ['APPROVED', 'PENDING', 'REJECTED']
